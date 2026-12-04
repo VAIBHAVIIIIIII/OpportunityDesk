@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try an interactive demo for exploring, comparing and tracking engineering internship opportunities.">
+  <title>Opportunity Desk · Summer 2027</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./lens.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to opportunities</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#explore" aria-label="Opportunity Desk home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Opportunity <span class="brand-accent">Desk</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#explore" data-view="explore">Explore</a>
+        <a href="#shortlist" data-view="shortlist">Shortlist <span id="saved-count" class="nav-count">0</span></a>
+        <a href="#research" data-view="research">Research</a>
+        <a href="#tracker" data-view="tracker">Applications</a>
+        <a href="#compare" data-view="compare">Compare <span id="compare-count" class="nav-count">0</span></a>
+      </nav>
+      <span class="portfolio-label">Portfolio demo</span>
+    </div>
+  </header>
+  <main class="shell desk">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span class="kicker-line"></span> Internship discovery</p>
+        <h1 id="hero-title">Opportunity Desk<span>.</span></h1>
+        <p class="hero-description">Discover engineering internships through the work teams are already doing.</p>
+        <div class="hero-actions">
+          <a class="button primary hero-action" href="#research">Browse research <span class="hero-arrow" aria-hidden="true"></span></a>
+        </div>
+        <p class="season"><time datetime="2027-05">May</time>–<time datetime="2027-07">July 2027</time><span aria-hidden="true">·</span> Sample workspace</p>
+      </div>
+      <div class="hero-art">
+        <div class="lens-stage" aria-hidden="true">
+          <div class="lens-fallback"></div>
+          <canvas id="opportunity-lens"></canvas>
+        </div>
+        <button class="motion-button" type="button" aria-controls="opportunity-lens" hidden>Pause motion</button>
+      </div>
+    </section>
+    <div class="metrics" id="metrics" aria-label="Research snapshot"></div>
+    <div id="view" tabindex="-1"></div>
+    <noscript>This site needs JavaScript to display the opportunity profiles and comparison tools.</noscript>
+  </main>
+  <aside id="tray" class="tray" aria-label="Comparison selection" hidden></aside>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <dialog id="proposal" aria-labelledby="proposal-title"></dialog>
+  <div id="announcement" class="sr-only" aria-live="polite" role="status"></div>
+  <div id="toast" class="toast" aria-hidden="true" hidden></div>
+</body>
+</html>

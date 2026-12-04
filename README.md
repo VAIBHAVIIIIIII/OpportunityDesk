@@ -1,23 +1,15 @@
 # Opportunity Desk
 
-Opportunity Desk is an evidence-based internship discovery dashboard for May–July 2027. It turns public engineering signals into scoped project ideas and keeps feasibility and application status visible alongside each opportunity.
+An interactive portfolio demo for finding engineering internship opportunities from public evidence. Try the May–July 2027 example workspace to shortlist companies, compare up to three proposed projects, review draft outreach, and track sample applications.
 
-- Search and filter companies, compare up to three side by side, and open the evidence behind each proposed project.
-- Review the proposed deliverable, technology, mentorship signals, hiring capacity and summer timing.
-- Track applications, add companies manually and prepare editable outreach drafts for review.
+The landing page uses a Canvas 2D lens rendered from procedural gold filaments. It tilts on hover, can be paused, and renders a still image when reduced motion is enabled.
 
 ## Run locally
 
-Use Node.js 24 or newer.
+From this directory, run `python3 -m http.server 4173 --bind 127.0.0.1 --directory public` and open http://127.0.0.1:4173.
 
-    npm run dev
+The demo uses sample company records and saves edits in your browser. Drafts are copyable. The demo has no account, send integration, shared database, or connection to the private research workspace.
 
-Open http://127.0.0.1:4173. The preview starts with sample companies and uses an in-memory SQLite database, so tracker edits last until the preview server restarts. Approve a draft in the interface to open it in Gmail for manual sending. LinkedIn notes are copyable.
+## Deploy to Vercel
 
-## Build
-
-    npm run build
-
-The output is a Worker ES module in `dist/server/index.js`. Hosted deployment requires a D1 binding named `DB`, the SQL migration in `drizzle/`, and a trusted sign-in gateway. The gateway must strip any client-supplied `oai-authenticated-user-id`, set it only after sign-in, and restrict the research service to the site owner before forwarding requests to the Worker. The local preview adapter is intended for development on loopback.
-
-The sample project uses public company information and placeholder applicant details.
+Import this directory as a Vercel project. Use the Other framework preset, leave the build command empty, and serve the `public` directory. The included `vercel.json` sets the framework and output directory.

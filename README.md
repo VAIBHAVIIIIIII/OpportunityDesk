@@ -15,3 +15,7 @@ Open http://127.0.0.1:4173. This is a demo: it has no account, email sending, sh
 ## Deploy to Vercel
 
 Import the repository using the Other framework preset and no build command. The project files are in the repository root.
+
+## Full application source
+
+The [Opportunity Desk application](opportunity-desk/) includes a company comparison dashboard, an application tracker, editable outreach drafts, and a Worker-backed research import service. See its [README](opportunity-desk/README.md) for local setup and hosting requirements.

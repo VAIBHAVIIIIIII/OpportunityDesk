@@ -1,0 +1,42 @@
+{
+  "batchId": "sample-public-research",
+  "checkedAt": "2026-12-03T18:40:37+00:00",
+  "companies": [
+    {
+      "company": "Nanonets",
+      "domain": "nanonets.com",
+      "signal": "Nanonets' OCR-3 research post documents schema-constrained extraction with field-level confidence and source coordinates. It also reports cases where the benchmark evaluator incorrectly rejected equivalent output.",
+      "evidenceUrl": "https://nanonets.com/research/nanonets-ocr-3",
+      "challenge": "An OCR score alone cannot show whether high-confidence fields are safe to pass into another system. Merged cells, blurry scans, and equivalent date formats may need different review rules.",
+      "proposal": "Spend eight weeks building a confidence calibration and review-queue prototype for one synthetic invoice schema. Generate fixtures with scan and table variations, normalize equivalent dates and amounts, and compare one global threshold with field-specific thresholds.",
+      "outcome": "A reproducible Python benchmark over 150–200 fixtures, a risk-versus-coverage chart, and a small reviewer queue. Report incorrect auto-accepts at equal review volume and precision on held-out layouts.",
+      "fit": "Sample lead. Check engineering scope, mentorship and the internship dates.",
+      "subject": "Fewer invoice fields in the review queue",
+      "hookIdea": "field-level invoice confidence checks"
+    },
+    {
+      "company": "SigNoz",
+      "domain": "signoz.io",
+      "signal": "SigNoz documents two paths for querying traces: the visual Query Builder in Trace Explorer and Dashboards, and ClickHouse SQL in Dashboards.",
+      "evidenceUrl": "https://signoz.io/docs/apm-and-distributed-tracing%2Fquerying-traces/",
+      "challenge": "Customers who move a trace query between the visual builder and SQL may need an easy way to check result parity and catch expensive filters as span volume grows.",
+      "proposal": "Build an eight-week Go or Python harness that loads synthetic OpenTelemetry spans into a local SigNoz stack and compares equivalent visual-builder and ClickHouse SQL filters across time windows, tag distributions and null handling.",
+      "outcome": "Publish 16 paired query fixtures, an exact result-parity check, and a p50/p95 runtime and rows-scanned report at three dataset sizes. Put the smallest workload in CI.",
+      "fit": "Sample lead. Check engineering scope, mentorship and the internship dates.",
+      "subject": "Check when two equivalent trace queries disagree",
+      "hookIdea": "validating equivalent trace-query filters"
+    },
+    {
+      "company": "Frappe",
+      "domain": "frappe.io",
+      "signal": "Frappe v16.62.0 adds a SQLite backup option for MariaDB restores and reports data it cannot store in the target engine.",
+      "evidenceUrl": "https://github.com/frappe/frappe/releases/tag/v16.62.0",
+      "challenge": "A migration warning can be useful yet still leave an administrator unsure which reports will change after a transfer. A preflight report could make differences easier to triage.",
+      "proposal": "Create an eight-week Python compatibility harness for synthetic Frappe sites, using SQLite and MariaDB fixtures with dates, decimal values, nullable fields and child documents. Compare representative reports before and after restoration.",
+      "outcome": "Deliver 12 generated fixtures, row and aggregate parity checks, and a dry-run report grouping unsupported values and report differences by DocType.",
+      "fit": "Sample lead. Check engineering scope, mentorship and the internship dates.",
+      "subject": "Test whether reports survive a database restore",
+      "hookIdea": "database-restore compatibility checks"
+    }
+  ]
+}

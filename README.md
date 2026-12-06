@@ -1,21 +1,17 @@
-# Opportunity Desk 🔎
+# OpportunityDesk v2 (Phase 1 Scaffold)
 
-An interactive portfolio demo for exploring engineering internship opportunities, comparing project ideas and drafting outreach. The workspace uses sample records and saves edits locally in your browser.
+Next.js (App Router) + Supabase SaaS scaffold for OpportunityDesk.
 
-The landing page features a procedural canvas lens, with pause and reduced-motion support.
+## Quick Start
 
-## Run locally
-
-```bash
-python3 -m http.server 4173 --bind 127.0.0.1
-```
-
-Open http://127.0.0.1:4173. This is a demo: it has no account, email sending, shared database or connection to a private research workspace.
-
-## Deploy to Vercel
-
-Import the repository using the Other framework preset and no build command. The project files are in the repository root.
-
-## Full application source
-
-The [Opportunity Desk application](opportunity-desk/) includes a company comparison dashboard, an application tracker, editable outreach drafts, and a Worker-backed research import service. See its [README](opportunity-desk/README.md) for local setup and hosting requirements.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Copy `.env.example` to `.env.local` and fill in your Supabase and Gemini keys.
+3. Run `supabase/migrations/0001_initial_schema.sql` in your Supabase SQL Editor.
+4. Create a private Storage bucket named `resumes` in Supabase.
+5. Start the dev server:
+   ```bash
+   npm run dev
+   ```

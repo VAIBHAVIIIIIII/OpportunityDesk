@@ -1,6 +1,6 @@
 # Opportunity Desk
 
-Opportunity Desk is an evidence-based internship discovery dashboard for May–July 2027. It links public engineering signals to scoped project ideas and shows feasibility and application status alongside each opportunity.
+Opportunity Desk is an evidence-based internship discovery dashboard. It links public engineering signals to scoped project ideas and shows feasibility and application status alongside each opportunity.
 
 - Search and filter companies, compare up to three side by side, and open the evidence behind each proposed project.
 - Review the proposed deliverable, technology, mentorship signals, hiring capacity and summer timing.

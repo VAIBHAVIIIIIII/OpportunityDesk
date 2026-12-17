@@ -1,5 +1,14 @@
 # Opportunity Desk 🔎
 
+<img src="docs/project-banner.svg" alt="OpportunityDesk project overview" width="100%"/>
+
+**Explore:** [Local demo](#run-locally) · [Deployment](#deploy-to-vercel) · [Full application](#full-application-source)
+
+| Discover | Compare | Act |
+| --- | --- | --- |
+| Explore sample engineering opportunities | Evaluate project ideas and company context | Draft outreach and track applications in the full application |
+
+
 An interactive portfolio demo for exploring engineering internship opportunities, comparing project ideas and drafting outreach. The workspace uses sample records and saves edits locally in your browser.
 
 The landing page features a procedural canvas lens, with pause and reduced-motion support.

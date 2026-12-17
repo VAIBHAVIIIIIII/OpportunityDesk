@@ -1,6 +1,6 @@
-# Opportunity Desk 🔎
+<a href="https://github.com/VAIBHAVIIIIIII"><img src="sketch.svg" width="100%" alt="Opportunity Desk — where should i apply? Back to Vaibhavi’s sketchbook"/></a>
 
-<img src="docs/project-banner.svg" alt="OpportunityDesk project overview" width="100%"/>
+## Opportunity Desk
 
 **Explore:** [Local demo](#run-locally) · [Deployment](#deploy-to-vercel) · [Full application](#full-application-source)
 
